@@ -1,20 +1,20 @@
 {
-  "name": "pyphonetics",
-  "package": "pyphonetics",
-  "version": "1.0.0",
-  "title": "مكتبة pyphonetics — مكتبة pyphonetics للغة APL للغة APL",
-  "description": "مكتبة pyphonetics للغة APL. كلمات عربية للغة APL تلف حزمة pyphonetics.",
-  "entry": "pyphonetics_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyphonetics"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyphonetics"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyphonetics"
+ "name": "pyphonetics",
+ "package": "pyphonetics",
+ "version": "1.0.0",
+ "title": "مكتبة pyphonetics للغة APL",
+ "description": "مكتبة pyphonetics للغة APL. كلمات عربية للغة APL تلف حزمة pyphonetics.",
+ "entry": "pyphonetics_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyphonetics"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyphonetics"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyphonetics"
 }
