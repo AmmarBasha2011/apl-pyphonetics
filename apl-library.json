@@ -3,7 +3,7 @@
  "package": "pyphonetics",
  "version": "1.0.0",
  "title": "مكتبة pyphonetics للغة APL",
- "description": "مكتبة pyphonetics للغة APL. كلمات عربية للغة APL تلف حزمة pyphonetics.",
+ "description": "خوارزميات لفظية ومقاييس مسافة بأسماء عربية: Soundex وLevenshtein.",
  "entry": "pyphonetics_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
